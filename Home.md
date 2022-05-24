@@ -18,6 +18,7 @@
  2. UI UX with XML / Graphics
  3. APIs / Data Management
  4. Hardware Permissions
+ 5. Playstore and Deployment 
 
 
 
