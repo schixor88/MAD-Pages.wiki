@@ -63,3 +63,27 @@ In above diagram, we can clearly see that the system and application program or 
 |It always depends upon operating system.|But it does not depend upon application software.it provides the path to execute or to run the application software.|
 |It runs when the user desires to run the application.|It boots up when the user wants and run until the user switches off the machine|
 |It’s examples are Photoshop, VLC player etc.|It’s examples are Microsoft Windows, Linux, Unix, DOS.|
+
+## Kernel
+A kernel is the core component of an operating system. It is also a system program. It is the part of Operating System which converts user commands into machine language.
+
+### Operating System (Recap)
+It is a system program that provides interface between user and computer. When machine boots up Operating System is the first program that loads.
+
+|OS|Kernel|
+|---|---|
+|Operating System is a system software.|Kernel is system software which is part of operating system.|
+|Operating System provides interface between user and hardware.|Kernel provides interface between applications and hardware|
+|It also provides protection and security|It’s main purpose is memory management, disk management, process management and task management.|
+|All system needs operating system to run.|All operating systems need kernel to run.|
+|Type of operating system includes single and multiuser OS, multiprocessor OS, Realtime OS, Distributed OS.|Type of kernel includes Monolithic and Micro kernel.|
+|It is the first program to load when computer boots up.|It is the first program to load when operating system loads.|
+
+
+### Kernel Deep-dive
+The kernel is so named because—like a seed inside a hard shell—it exists within the OS and controls all the major functions of the hardware, whether it’s a phone, laptop, server, or any other kind of computer.
+
+The main purpose of a computer is to run a predefined sequence of instructions, known as a program. A program under execution is often referred to as a process. Now, most special purpose computers are meant to run a single process, but in a sophisticated system such a general purpose computer, are intended to run many processes simultaneously. Any kind of process requires hardware resources such are Memory, Processor time, Storage space, etc. In a General Purpose Computer running many processes simultaneously, we need a middle layer to manage the distribution of the hardware resources of the computer efficiently and fairly among all the various processes running on the computer. This middle layer is referred to as the kernel. Basically the kernel virtualizes the common hardware resources of the computer to provide each process with its own virtual resources. This makes the process seem as it is the sole process running on the machine. The kernel is also responsible for preventing and mitigating conflicts between different processes. This schematically represented as:
+![image](https://user-images.githubusercontent.com/17951275/169955216-8db31213-3b68-44c0-b1ed-050988a33128.png)
+
+
