@@ -1,10 +1,6 @@
 # Intent
-Basic code snippets for everyone!
-
-## Intent
 
 ### Simple intent
-
 ```java
 //create new intent
 Intent intent = new Intent(MainActivity.this,LoginActivity.class);
