@@ -1,6 +1,4 @@
-# Button
-
-## Simple Click Action
+### Simple Click Action
 ```java
 buttonOne.setOnClickListener(new View.OnClickListener() {
    @Override
