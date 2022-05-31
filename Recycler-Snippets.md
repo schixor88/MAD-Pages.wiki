@@ -1,6 +1,6 @@
-# Recycler
-
 ### Boilerplate
+
+>Adapter
 ```java
 public class SimpleRecyclerViewAdapter extends RecyclerView.Adapter<SimpleRecyclerViewAdapter.MyViewHolder> {
 
@@ -37,3 +37,7 @@ public class SimpleRecyclerViewAdapter extends RecyclerView.Adapter<SimpleRecycl
     }
 }
 ```
+
+### With constructor for number of items
+
+### With constructor for num
