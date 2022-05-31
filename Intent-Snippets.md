@@ -1,5 +1,3 @@
-# Intent
-
 ### Simple intent
 ```java
 //create new intent
